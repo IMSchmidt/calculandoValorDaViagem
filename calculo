@@ -1,0 +1,25 @@
+onsole.log("Desafio 1 da DIO");
+/*
+Faça um programa para calcular o valor de uma viagem.
+Você terá 3 variáveis,  sendo elas:
+1 - preço do combustivel
+2 - Gasto médio de combustivel do carro por km
+3 - DIstancia em km da viagem
+
+*/
+let preco = 5;
+
+let consumo = 12;
+
+let distancia = 430;
+
+
+console.log(distancia / consumo);
+console.log((distancia / consumo)*preco);
+
+let viagem = (distancia / consumo)*preco;
+
+console.log(viagem.toFixed(2));
+/*
+Converteu em texto e limitou a saída em duas casas depois da virgula.
+*/
